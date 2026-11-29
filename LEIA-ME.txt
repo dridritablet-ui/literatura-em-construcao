@@ -1,0 +1,23 @@
+LITERATURA EM CONSTRUÇÃO
+
+Conteúdo: 24 módulos e 144 assuntos.
+
+Recursos:
+- Início com painel de progresso
+- Cronograma com busca e filtros
+- Aulas-guia com questão de leitura, conceitos, lembretes e questões
+- Linha do tempo literária
+- Meu caderno com anotações
+- Revisão e acompanhamento
+- Biblioteca com obras e acervos de consulta
+
+PUBLICAÇÃO
+1. Extraia o ZIP.
+2. No repositório, clique em Add file > Upload files.
+3. Envie os sete arquivos: index.html, styles.css, data.js, lessons.js, library.js, timeline.js e app.js.
+4. Clique em Commit changes.
+5. Em Settings > Pages, selecione Deploy from a branch, main e /(root), se ainda não estiver configurado.
+6. Aguarde a publicação.
+
+O progresso e as anotações ficam salvos no navegador/dispositivo utilizado.
+As aulas são guias iniciais. O estudo literário deve incluir leitura das obras integrais e análise de passagens.
